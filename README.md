@@ -43,9 +43,9 @@ Este projeto recria as telas principais do LinkedIn como um estudo de componenti
 
 | Tecnologia | Uso |
 |---|---|
-| React (JSX) | Componentes e telas da interface |
-| JavaScript | Estado, contexto e hooks |
-| CSS | Estilos dos componentes e das páginas |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="18"> React (JSX) | Componentes e telas da interface |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18"> JavaScript | Estado, contexto e hooks |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="18"> CSS | Estilos dos componentes e das páginas |
 
 
 ---
